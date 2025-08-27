@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comité Editorial - Sociedad Peruana de Medicina de Emergencias y Desastres</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-pattern {
+            background-image: url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            background-blend-mode: overlay;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .transition-all {
+            transition: all 0.3s ease;
+        }
+        
+        .separator {
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: #4a5568;
+            margin: 20px 0;
+        }
+        
+        .separator::before, .separator::after {
+            content: "";
+            flex: 1;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .separator::before {
+            margin-right: 1em;
+        }
+        
+        .separator::after {
+            margin-left: 1em;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-4">
+                <div class="bg-blue-800 text-white p-3 rounded-lg">
+                    <i class="fas fa-book-medical text-2xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold text-blue-900">Sociedad Peruana de Medicina de Emergencias y Desastres</h1>
+                    <p class="text-sm text-gray-600">Comité Editorial Científico</p>
+                </div>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#inicio" class="text-blue-800 font-medium hover:text-blue-600 transition-all">Inicio</a>
+                <a href="#capacitaciones" class="text-gray-600 hover:text-blue-800 transition-all">Capacitaciones</a>
+                <a href="#investigacion" class="text-gray-600 hover:text-blue-800 transition-all">Investigación</a>
+                <a href="#miembros" class="text-gray-600 hover:text-blue-800 transition-all">Miembros</a>
+                <a href="#contacto" class="text-gray-600 hover:text-blue-800 transition-all">Contacto</a>
+            </nav>
+            <button class="md:hidden text-gray-600">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-pattern bg-blue-900 bg-opacity-90 text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Promoviendo la Excelencia en Publicación Científica</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">Promoviendo la calidad editorial y la investigación en medicina de emergencias y desastres en el Perú</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#capacitaciones" class="bg-white text-blue-800 px-6 py-3 rounded-lg font-medium hover:bg-gray-100 transition-all">
+                    <i class="fas fa-chalkboard-teacher mr-2"></i> Capacitaciones
+                </a>
+                <a href="#investigacion" class="bg-blue-700 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-600 transition-all">
+                    <i class="fas fa-flask mr-2"></i> Proyectos de Investigación
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Capacitaciones Section -->
+    <section id="capacitaciones" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-blue-900 mb-4">Capacitaciones Editoriales</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto"></div>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Programas de formación para editores y revisores científicos en medicina de emergencias</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Curso 1 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-md card-hover transition-all">
+                    <div class="bg-blue-800 text-white p-4">
+                        <h3 class="font-bold text-xl">Introducción a la Revisión por Pares</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center text-yellow-500 mb-3">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="text-gray-600 ml-2 text-sm">4.7 (86)</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Curso fundamental para nuevos revisores científicos, cubriendo principios éticos, estructura de revisiones y criterios de evaluación.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full">Principiantes</span>
+                            <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full">8 horas</span>
+                            <span class="bg-purple-100 text-purple-800 text-xs px-3 py-1 rounded-full">Certificado</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div class="text-sm text-gray-500">
+                                <i class="far fa-calendar-alt mr-1"></i> Próxima sesión: 15 Nov 2023
+                            </div>
+                            <button class="bg-blue-700 text-white px-4 py-2 rounded-lg text-sm hover:bg-blue-600 transition-all">
+                                Inscribirse
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Curso 2 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-md card-hover transition-all">
+                    <div class="bg-blue-800 text-white p-4">
+                        <h3 class="font-bold text-xl">Edición Científica Avanzada</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center text-yellow-500 mb-3">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="text-gray-600 ml-2 text-sm">4.9 (42)</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Para editores con experiencia, enfocado en estándares internacionales, manejo de sistemas editoriales y toma de decisiones editoriales.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full">Avanzado</span>
+                            <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full">16 horas</span>
+                            <span class="bg-purple-100 text-purple-800 text-xs px-3 py-1 rounded-full">Certificado</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div class="text-sm text-gray-500">
+                                <i class="far fa-calendar-alt mr-1"></i> Próxima sesión: 5 Dic 2023
+                            </div>
+                            <button class="bg-blue-700 text-white px-4 py-2 rounded-lg text-sm hover:bg-blue-600 transition-all">
+                                Inscribirse
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Curso 3 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-md card-hover transition-all">
+                    <div class="bg-blue-800 text-white p-4">
+                        <h3 class="font-bold text-xl">Redacción Científica en Inglés</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center text-yellow-500 mb-3">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span class="text-gray-600 ml-2 text-sm">4.5 (63)</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Mejora tus habilidades para publicar en revistas internacionales, con énfasis en estructura, estilo y lenguaje académico en inglés.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full">Intermedio</span>
+                            <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full">12 horas</span>
+                            <span class="bg-purple-100 text-purple-800 text-xs px-3 py-1 rounded-full">Certificado</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div class="text-sm text-gray-500">
+                                <i class="far fa-calendar-alt mr-1"></i> Próxima sesión: 20 Nov 2023
+                            </div>
+                            <button class="bg-blue-700 text-white px-4 py-2 rounded-lg text-sm hover:bg-blue-600 transition-all">
+                                Inscribirse
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#" class="inline-flex items-center text-blue-800 font-medium hover:text-blue-600 transition-all">
+                    Ver todas las capacitaciones
+                    <i class="fas fa-chevron-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investigación Section -->
+    <section id="investigacion" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-blue-900 mb-4">Proyectos de Investigación</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto"></div>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Investigaciones en curso lideradas por nuestro comité editorial</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <!-- Proyecto 1 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover transition-all">
+                    <div class="h-48 bg-blue-100 flex items-center justify-center">
+                        <i class="fas fa-heartbeat text-6xl text-blue-800"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-bold text-xl text-blue-900">Epidemiología de Emergencias Cardiovasculares en Perú</h3>
+                            <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full">En curso</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Estudio multicéntrico sobre características, manejo y resultados de emergencias cardiovasculares en servicios de urgencias peruanos.</p>
+                        <div class="flex items-center text-sm text-gray-500">
+                            <i class="fas fa-user-md mr-2"></i>
+                            <span>Dr. Carlos Mendoza (Investigador Principal)</span>
+                        </div>
+                        <div class="separator my-4"></div>
+                        <div class="flex justify-between items-center">
+                            <div class="text-sm">
+                                <span class="text-gray-500">Colaboradores:</span>
+                                <span class="font-medium">8 instituciones</span>
+                            </div>
+                            <a href="#" class="text-blue-700 text-sm font-medium hover:text-blue-600 transition-all">
+                                Más detalles
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Proyecto 2 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover transition-all">
+                    <div class="h-48 bg-blue-100 flex items-center justify-center">
+                        <i class="fas fa-ambulance text-6xl text-blue-800"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-bold text-xl text-blue-900">Protocolos de Triage en Desastres Naturales</h3>
+                            <span class="bg-yellow-100 text-yellow-800 text-xs px-3 py-1 rounded-full">Fase inicial</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Evaluación y propuesta de mejora para sistemas de triage en contextos de desastres naturales en zonas rurales del Perú.</p>
+                        <div class="flex items-center text-sm text-gray-500">
+                            <i class="fas fa-user-md mr-2"></i>
+                            <span>Dra. Luisa Fernández (Investigadora Principal)</span>
+                        </div>
+                        <div class="separator my-4"></div>
+                        <div class="flex justify-between items-center">
+                            <div class="text-sm">
+                                <span class="text-gray-500">Colaboradores:</span>
+                                <span class="font-medium">5 instituciones</span>
+                            </div>
+                            <a href="#" class="text-blue-700 text-sm font-medium hover:text-blue-600 transition-all">
+                                Más detalles
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-md p-8">
+                <h3 class="font-bold text-xl text-blue-900 mb-4">Convocatoria para Investigadores</h3>
+                <p class="text-gray-600 mb-6">El Comité Editorial invita a investigadores en medicina de emergencias y desastres a presentar propuestas para nuevos proyectos colaborativos. Ofrecemos asesoría metodológica y apoyo editorial para publicaciones científicas.</p>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-blue-50 p-4 rounded-lg">
+                        <h4 class="font-medium text-blue-800 mb-2"><i class="fas fa-check-circle mr-2"></i> Requisitos</h4>
+                        <ul class="text-sm text-gray-600 list-disc pl-5">
+                            <li class="mb-1">Vinculación con institución de salud o académica</li>
+                            <li class="mb-1">Experiencia previa en investigación</li>
+                            <li class="mb-1">Propuesta alineada con nuestras líneas de investigación</li>
+                        </ul>
+                    </div>
+                    <div class="bg-green-50 p-4 rounded-lg">
+                        <h4 class="font-medium text-green-800 mb-2"><i class="fas fa-calendar-check mr-2"></i> Fechas importantes</h4>
+                        <ul class="text-sm text-gray-600">
+                            <li class="mb-1"><span class="font-medium">15 Oct 2023:</span> Apertura de convocatoria</li>
+                            <li class="mb-1"><span class="font-medium">30 Nov 2023:</span> Cierre de recepción</li>
+                            <li class="mb-1"><span class="font-medium">15 Ene 2024:</span> Resultados</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mt-6 text-center">
+                    <button class="bg-blue-700 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-600 transition-all">
+                        <i class="fas fa-file-alt mr-2"></i> Presentar propuesta
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Miembros Section -->
+    <section id="miembros" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-blue-900 mb-4">Nuestro Comité Editorial</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto"></div>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Expertos en medicina de emergencias y edición científica</p>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                <!-- Miembro 1 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-md text-center p-6 card-hover transition-all">
+                    <div class="w-32 h-32 mx-auto rounded-full bg-blue-200 mb-4 overflow-hidden">
+                        <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Dra. Laura Gutierrez" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="font-bold text-lg text-blue-900">Dra. Laura Gutiérrez</h3>
+                    <p class="text-blue-700 text-sm mb-2">Editora en Jefe</p>
+                    <p class="text-gray-600 text-sm mb-4">Hospital Nacional Edgardo Rebagliati Martins</p>
+                    <div class="flex justify-center space-x-3">
+                        <a href="#" class="text-blue-600 hover:text-blue-800"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-gray-600 hover:text-blue-800"><i class="fas fa-envelope"></i></a>
+                        <a href="#" class="text-gray-600 hover:text-blue-800"><i class="fas fa-file-alt"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Miembro 2 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-md text-center p-6 card-hover transition-all">
+                    <div class="w-32 h-32 mx-auto rounded-full bg-blue-200 mb-4 overflow-hidden">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Dr. Carlos Mendoza" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="font-bold text-lg text-blue-900">Dr. Carlos Mendoza</h3>
+                    <p class="text-blue-700 text-sm mb-2">Editor Asociado</p>
+                    <p class="text-gray-600 text-sm mb-4">Universidad Peruana Cayetano Heredia</p>
+                    <div class="flex justify-center space-x-3">
+                        <a href="#" class="text-blue-600 hover:text-blue-800"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-gray-600 hover:text-blue-800"><i class="fas fa-envelope"></i></a>
+                        <a href="#" class="text-gray-600 hover:text-blue-800"><i class="fas fa-file-alt"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Miembro 3 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-md text-center p-6 card-hover transition-all">
+                    <div class="w-32 h-32 mx-auto rounded-full bg-blue-200 mb-4 overflow-hidden">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Dra. Luisa Fernández" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="font-bold text-lg text-blue-900">Dra. Luisa Fernández</h3>
+                    <p class="text-blue-700 text-sm mb-2">Editora de Sección</p>
+                    <p class="text-gray-600 text-sm mb-4">Instituto
+</body>
+</html>
